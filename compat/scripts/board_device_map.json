@@ -61,6 +61,7 @@
   "allwinner/sun8i-r16-nintendo-nes-classic": "nintendo-nes-classic",
   "allwinner/sun8i-r16-nintendo-super-nes-classic": "nintendo-snes-classic",
   "allwinner/t527/orangepi-4a": "orange-pi-4a",
+  "allwinner/t527/radxa-cubie-a5e": "radxa-cubie-a5e",
   "allwinner/t527/trimui-smart-pro-s": "trimui-smart-pro-s",
   "amlogic/meson-g12a-radxa-zero": "radxa-zero",
   "amlogic/meson-g12b-a311d-bananapi-m2s": "banana-pi-m2s",
