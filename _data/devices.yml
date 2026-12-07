@@ -84,6 +84,18 @@ anbernic-rg-ds:
 
 
     Download the current RK3566/RK3568 REG Linux image from the REG Linux download page. Flash it to an SD card.'
+anbernic-rg-ds-plus:
+  title: Anbernic Rg DS Plus
+  brand: Anbernic
+  type: handheld
+  manufacturer:
+  - Anbernic
+  soc:
+  - Rockchip RK3566/RK3568
+  image: /assets/images/anbernic-rg-ds-plus.webp
+  board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-ds-plus/
+  description: REG Linux image for Anbernic Rg DS Plus powered by Rockchip RK3566/RK3568.
+  lede: Anbernic Rg DS Plus pairs the Rockchip RK3566/RK3568 SoC with the REG Linux stack for a polished retro console.
 anbernic-rg-vita:
   title: Anbernic
   brand: Anbernic
